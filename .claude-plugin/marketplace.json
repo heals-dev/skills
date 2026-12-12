@@ -1,0 +1,11 @@
+{
+  "name": "heals",
+  "owner": { "name": "heals" },
+  "plugins": [
+    {
+      "name": "heals",
+      "source": "./plugins/heals",
+      "description": "Skills for putting heals, self-healing for live systems, on your own apps."
+    }
+  ]
+}
